@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Big Shoulders Stencil Text", sans-serif;
+  --font-body: "Inconsolata", monospace;
+
+  --background: #ffffff;
+  --foreground: #171717;
+  --sneak-black: #0a0a0a;
+  --sneak-white: #f9f9f9;
+  --sneak-grey: #999999;
+  --primary-red: #ff3b3b;
+  --accent-purple: #9c27b0;
+  --main-blue: #407ba7ff;
+  --highlight-red: #ff002bff;
+  --outline-blue: #002962ff;
+  --darker-blue: #00043aff;
+
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+}
+
+.text-outline {
+  text-shadow:
+    -1px -1px 0 #000,
+     1px -1px 0 #000,
+    -1px  1px 0 #000,
+     1px  1px 0 #000;
+}

@@ -1,0 +1,52 @@
+{
+  "name": "sneaktrack",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "backfill": "node --loader ts-node/esm --no-warnings --experimental-specifier-resolution=node scripts/backfillMissingImages.ts"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "chrome-aws-lambda": "^10.1.0",
+    "clsx": "^2.1.1",
+    "dotenv": "^16.4.7",
+    "firebase": "^11.6.0",
+    "firebase-admin": "^13.3.0",
+    "firebase-functions": "^6.3.2",
+    "lucide-react": "^0.487.0",
+    "next": "^15.2.4",
+    "p-map": "^7.0.3",
+    "p-timeout": "^6.1.4",
+    "postcss-import": "^16.1.0",
+    "puppeteer": "^24.7.2",
+    "puppeteer-core": "^24.6.1",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "sharp": "^0.34.1",
+    "sneaks-api": "^1.2.3"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4.0.17",
+    "@types/cheerio": "^0.22.35",
+    "@types/node": "^22.15.2",
+    "@types/puppeteer": "^7.0.4",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19",
+    "@types/tailwindcss": "^3.1.0",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^9",
+    "eslint-config-next": "15.2.3",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^4.1.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  },
+  "type": "module"
+}
